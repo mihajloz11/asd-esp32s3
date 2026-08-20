@@ -5,6 +5,7 @@
  * DCASE ventilatora i stoji u flešu; ovdje se mjeri SAMO centar novog primjerka.
  *
  * Build:  set ASD_PSD_LIVE=1  &&  idf.py reconfigure build flash monitor
+ * Research sidecar (bez PCM): dodatno set ASD_RESEARCH_TELEMETRY=1.
  */
 #ifndef ASD_PSD_LIVE_H
 #define ASD_PSD_LIVE_H
