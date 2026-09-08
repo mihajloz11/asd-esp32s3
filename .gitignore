@@ -41,3 +41,12 @@ models/*.npz
 results/*.wav
 .venv-ci/
 .venv-bare/
+
+# local credentials and review outputs
+.env
+.env.*
+!.env.example
+*.pem
+firmware/esp32s3_asd/build-*/
+dist/
+~$*
