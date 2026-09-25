@@ -50,3 +50,6 @@ results/*.wav
 firmware/esp32s3_asd/build-*/
 dist/
 ~$*
+
+# Windows/OneDrive smeće
+desktop.ini
