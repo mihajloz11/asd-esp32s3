@@ -41,3 +41,6 @@ models/*.npz
 results/*.wav
 .venv-ci/
 .venv-bare/
+results/mjerenje_2026-09-21/backup/*.bin
+results/mjerenje_2026-09-21/build/
+
